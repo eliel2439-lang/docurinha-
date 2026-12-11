@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://docurinhaconfeitaria.com.br/sitemap.xml
